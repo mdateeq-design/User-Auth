@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Deployment Simulator</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="hero">
+    <h1>
+      🚀 Project Simulator
+      <span>by DevLab</span>
+    </h1>
+    <p>Launch your projects in style—sign up, deploy, unlock bonuses!</p>
+  </div>
+  <main>
+    <div id="auth-container" class="glass-card">
+      <form id="login-form" autocomplete="off">
+        <h2><span>🔒</span> Login</h2>
+        <div class="input-group">
+          <input type="email" id="login-email" placeholder="Email" required>
+          <span class="input-icon">📧</span>
+        </div>
+        <div class="input-group">
+          <input type="password" id="login-password" placeholder="Password" required>
+          <span class="input-icon">🔑</span>
+        </div>
+        <button type="submit" class="primary">Login</button>
+        <p class="switch-msg">
+          New user?
+          <a href="#" id="switch-to-signup">Sign up</a>
+        </p>
+      </form>
+      <form id="signup-form" style="display:none;" autocomplete="off">
+        <h2><span>🆕</span> Sign Up</h2>
+        <div class="input-group">
+          <input type="email" id="signup-email" placeholder="Email" required>
+          <span class="input-icon">📧</span>
+        </div>
+        <div class="input-group">
+          <input type="password" id="signup-password" placeholder="Password" required>
+          <span class="input-icon">🔑</span>
+        </div>
+        <div class="input-group">
+          <input type="password" id="signup-confirm" placeholder="Confirm Password" required>
+          <span class="input-icon">✅</span>
+        </div>
+        <button type="submit" class="primary">Sign Up</button>
+        <p class="switch-msg">
+          Already registered?
+          <a href="#" id="switch-to-login">Login</a>
+        </p>
+      </form>
+    </div>
+
+    <section id="dashboard" class="glass-card" style="display:none;">
+      <header class="dashboard-header">
+        <h2>Welcome to Your Dashboard 🌈</h2>
+        <button id="logout" class="logout-btn">Logout</button>
+      </header>
+      <form id="deploy-form" class="deploy-form">
+        <div class="input-group">
+          <input type="text" id="project-name" placeholder="Project Name" required>
+          <span class="input-icon">📁</span>
+        </div>
+        <div class="input-group">
+          <textarea id="project-desc" placeholder="Description" required></textarea>
+          <span class="input-icon">📝</span>
+        </div>
+        <button type="submit" class="primary">Deploy Project</button>
+      </form>
+      <div id="quiz-section" style="display:none;">
+        <h3>🎮 Quick Quiz for Bonuses!</h3>
+        <div class="quiz-card">
+          <p id="quiz-question"></p>
+          <input type="text" id="quiz-answer" placeholder="Your answer">
+          <button id="submit-quiz" class="secondary">Submit</button>
+          <p id="quiz-feedback"></p>
+          <p id="quiz-progress"></p>
+        </div>
+      </div>
+      <div id="deploy-status"></div>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 Project Simulator. UI inspired by trending web design.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
